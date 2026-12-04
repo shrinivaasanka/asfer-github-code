@@ -27703,7 +27703,7 @@ References:
 Before redistricting :
 	C1 - {P1: 20 votes, P2: 10 votes, P3: 3 votes} - victory margin for P1: 10 votes
 After redistricting C1 to {C1,C2}: 
-	C1 - {P1: 11 votes, P2: 4 votes, P3: 3 votes} - victory margin for P1: 7 votes
+	C1 - {P1: 11 votes, P2: 4 votes, P3: 0 votes} - victory margin for P1: 7 votes
 	C2 - {P1: 9 votes, P2: 6 votes, P3: 3 votes} - victory margin for P1: 3 votes (equals votes garnered by P3 which means if P2 and P3 ally, P1 can be levelled - impossible before redistricting)
 
 -------------------------------------------------------------------------------------------
