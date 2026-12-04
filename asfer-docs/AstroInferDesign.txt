@@ -4437,8 +4437,13 @@ in CompareAndExchange phase.
 
 References:
 -----------
-265.4 Unique Games Conjecture and Label Cover - https://en.wikipedia.org/wiki/Unique_games_conjecture
+265.4 Unique Games Conjecture and Label Cover - https://en.wikipedia.org/wiki/Unique_games_conjecture - VoterSAT could be formulated as UGC-Label Cover problem in which each edge of the graph corresponds to an "if" implication from a set of implications through which the voter casts vote for-against traversing a decision tree. In the example set of graph edges with 4 predicate vertices v1,v2,v3,v4 as depicted in the graph https://en.wikipedia.org/wiki/Unique_games_conjecture#/media/File:Unique_label_cover_no-instance_with_assignment.svg only 3 of the 4 conditions are allowed in its predicate version below - In mathematical logic terms, label colors act as model for each of the following first order logic statements: 
+	(*) If green (v1) then red (v2) - allowed 
+	(*) If red (v2) then red (v3) - allowed
+	(*) If red (v3) then blue (v4) - allowed
+	(*) If green (v1) then red (v3) - not allowed
 265.5 Design of Approximation Algorithms - Page 442 - http://www.designofapproxalgs.com/book.pdf
+265.6 Proof of Unique Games Conjecture(UGC) - OpenAI - https://github.com/openai/math/blob/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf
 
 -------------------------------------------------------------------------
 266. Commits 1 as on 29 April 2016
