@@ -56,6 +56,23 @@ def extract_triplets(text):
         triplets.append({'head': subject.strip(), 'type': relation.strip(),'tail': object_.strip()})
     return triplets
 
+def analyze_MathLib_knowledge_graph():
+	import pandas as pd
+	import networkx as nx
+	nodes = pd.read_csv("mathlib_nodes.csv")
+	edges = pd.read_csv("mathlib_edges.csv")
+	G = nx.from_pandas_edgelist( edges, source="source", target="target", create_using=nx.DiGraph())
+	print("Nodes:", G.number_of_nodes())
+	print("Edges:", G.number_of_edges())
+	print("Density:", nx.density(G))
+	print( "Top indegree theorems:", sorted( G.in_degree(), key=lambda x: x[1], reverse=True)[:20])
+	pr=nx.pagerank(G)
+	print("Page Rank of Mathlib - top centrality theorems:",sorted(pr.items(), key=lambda x: x[1], reverse=True)[:20])
+	#apsp=dict(nx.all_pairs_shortest_path(G))
+	#print("All pairs shortest paths :",apsp)
+	print("Link prediction - likelihood of an implication between 2 Mathlib vertices:")
+	link_prediction(G.to_undirected())
+
 def create_SpaCy_knowledge_graph(text):
     import spacy
     import spacy_component 
@@ -168,28 +185,52 @@ def create_PrimeKG_knowledge_graph(mode="CSV",query='y_type=="drug"|x_type=="dru
         nodes=data.get_node_list(type = 'disease')
         print("nodes:",nodes)
 
-def link_prediction(nxgraph):
-    rai=nx.resource_allocation_index(nxgraph)
-    for u,v,p in rai:
-        print("Link prediction - Resource allocation index : "+ u + " -- " + v + ":",p)
-    jcoeff=nx.jaccard_coefficient(nxgraph)
-    for u,v,p in jcoeff:
-        print("Link prediction - Jaccard coefficient :" + u + " -- " + v + ":",p)
-    adamicadar=nx.adamic_adar_index(nxgraph)
-    for u,v,p in adamicadar:
-        print("Link prediction - Adamic-Adar index :" + u + " -- " + v + ":",p)
-    prefattach=nx.preferential_attachment(nxgraph)
-    for u,v,p in prefattach:
-        print("Link prediction - Preferential attachment :" + u + " -- " + v + ":",p)
-    print(nxgraph.nodes)
-    for n in nxgraph.nodes:
-        nxgraph.nodes[n]["community"]=0
-    soundhopcroft=nx.cn_soundarajan_hopcroft(nxgraph)
-    for u,v,p in soundhopcroft:
-        print("Link prediction - Soundarrajan - Hopcroft  :" + u + " -- " + v + ":",p)
-    ccpa=nx.common_neighbor_centrality(nxgraph)
-    for u,v,p in ccpa:
-        print("Link prediction - CCPA score :" + u + " -- " + v + ":",p) 
+def link_prediction(nxgraph,maxedges=10,algorithm="ResourceAllocationIndex"):
+    if algorithm=="ResourceAllocationIndex":
+        rai=nx.resource_allocation_index(nxgraph)
+        iterations=0
+        for u,v,p in rai:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - Resource allocation index : "+ u + " -- " + v + ":",p)
+            iterations+=1
+    if algorithm=="JaccardCoefficient":
+        jcoeff=nx.jaccard_coefficient(nxgraph)
+        iterations=0
+        for u,v,p in jcoeff:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - Jaccard coefficient :" + u + " -- " + v + ":",p)
+            iterations+=1
+    if algorithm=="AdamicAdar":
+        iterations=0
+        adamicadar=nx.adamic_adar_index(nxgraph)
+        for u,v,p in adamicadar:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - Adamic-Adar index :" + u + " -- " + v + ":",p)
+            iterations+=1
+    if algorithm=="PreferentialAttachment":
+        iterations=0
+        prefattach=nx.preferential_attachment(nxgraph)
+        for u,v,p in prefattach:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - Preferential attachment :" + u + " -- " + v + ":",p)
+            iterations+=1
+    if algorithm=="SoundarrajanHopcroft":
+        iterations=0
+        print(nxgraph.nodes)
+        for n in nxgraph.nodes:
+            nxgraph.nodes[n]["community"]=0
+        soundhopcroft=nx.cn_soundarajan_hopcroft(nxgraph)
+        for u,v,p in soundhopcroft:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - Soundarrajan - Hopcroft  :" + u + " -- " + v + ":",p)
+            iterations+=1
+    if algorithm=="CommonNeighborCentrality":
+        iterations=0
+        ccpa=nx.common_neighbor_centrality(nxgraph)
+        for u,v,p in ccpa:
+            if p > 0 and iterations < maxedges:
+                print("Link prediction - CCPA score :" + u + " -- " + v + ":",p) 
+            iterations+=1
     return (rai,jcoeff,adamicadar,prefattach,soundhopcroft,ccpa)
 
 def lambda_functions_from_knowledge_graph(edgelabels):
@@ -206,5 +247,6 @@ def lambda_functions_from_knowledge_graph(edgelabels):
 if __name__=="__main__":
     #create_REBEL_knowledge_graph("This is an example sentence for knowledge graph extraction")
     #create_SpaCy_knowledge_graph("A large language model (LLM) is a computational model capable of language generation or other natural language processing tasks. As language models, LLMs acquire these abilities by learning statistical relationships from vast amounts of text during a self-supervised and semi-supervised training process.")
-    create_PrimeKG_knowledge_graph(mode="CSV",query='x_type=="drug" & y_type=="disease" & relation=="indication"',chunksz=1000,numberofrows=1000,maximumedges=100)
+    #create_PrimeKG_knowledge_graph(mode="CSV",query='x_type=="drug" & y_type=="disease" & relation=="indication"',chunksz=1000,numberofrows=1000,maximumedges=100)
     #create_PrimeKG_knowledge_graph(mode="CSV",query='x_type=="disease" & y_type=="drug" & relation=="indication"',chunksz=100,numberofrows=1000,maximumedges=10)
+    analyze_MathLib_knowledge_graph()

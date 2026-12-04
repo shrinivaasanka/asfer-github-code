@@ -1,0 +1,12 @@
+Nodes: 308060
+Edges: 8436366
+Density: 8.88968148006536e-05
+Top indegree theorems: [('OfNat.ofNat', 89936), ('Eq.refl', 69580), ('DFunLike.coe', 65437), ('Membership.mem', 63530), ('Eq.mpr', 62942), ('Set', 59997), ('Eq.trans', 58686), ('Semiring.toNonAssocSemiring', 56019), ('of_eq_true', 48801), ('PartialOrder.toPreorder', 48295), ("congrFun'", 45516), ('CategoryTheory.Category', 44487), ('Zero.toOfNat0', 43832), ('LE.le', 42836), ('Eq.symm', 42542), ('instOfNatNat', 42069), ('CommSemiring.toSemiring', 42069), ('CategoryTheory.Category.toCategoryStruct', 40988), ('CategoryTheory.CategoryStruct.toQuiver', 38492), ('Preorder.toLE', 38221)]
+Page Rank of Mathlib - top centrality theorems: [('CategoryTheory.Category.mk', 0.015091034714229767), ('OfNat.mk', 0.014490647536620235), ('outParam', 0.013995885399904), ('OfNat', 0.012532036979223499), ('CategoryTheory.Category', 0.012266709079337624), ('Eq.refl', 0.010550857452376286), ('Quiver', 0.009713298660206449), ('Quiver.mk', 0.009474907600551363), ('LE', 0.00842835578931755), ('LE.mk', 0.008364151116853381), ('Set', 0.008195085540272342), ('CategoryTheory.CategoryStruct', 0.007387693327014199), ('Quiver.Hom', 0.0066692096228847045), ('CategoryTheory.CategoryStruct.mk', 0.006580785690890182), ('OfNat.ofNat', 0.005923933424607535), ('Iff.intro', 0.005512967432812468), ('Zero.mk', 0.005428119072223131), ('CategoryTheory.CategoryStruct.toQuiver', 0.005357202041893633), ('Zero', 0.005341653408019008), ('Mul', 0.005123916958249177)]
+Link prediction - likelihood of an implication between 2 Mathlib vertices:
+Link prediction - Resource allocation index : Ideal.le_jacobson -- Set.notMem_singleton_empty: 6.253080342306468e-05
+Link prediction - Resource allocation index : Ideal.le_jacobson -- perfectClosure.perfectRing: 0.0001903430707529326
+Link prediction - Resource allocation index : Ideal.le_jacobson -- Finpartition.extend.congr_simp: 4.6867478112046736e-05
+Link prediction - Resource allocation index : Ideal.le_jacobson -- SSet.Truncated.HomotopyCategory.mkNatTrans.congr_simp: 2.334430515675701e-05
+Link prediction - Resource allocation index : Ideal.le_jacobson -- Ordinal.bsup_const: 8.551403378461185e-05
+Link prediction - Resource allocation index : Ideal.le_jacobson -- Algebra.IsInvariant.orbit_eq_primesOver: 0.0005397910469963238
