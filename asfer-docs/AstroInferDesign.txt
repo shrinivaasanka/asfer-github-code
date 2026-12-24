@@ -27770,7 +27770,7 @@ References:
 -----------------------------------------------------------------------------------------
 1702. (THEORY and FEATURE) Counterexamples in Democracy - A Simulation of Depth-2 Majority Voting through Axiom of Choice and derivation of a choice function - 24 December 2026 - related to 1696,1411,719,657,490  and all sections on Majority Voting, DRONA Drone Electronic Voting Machine, Condorcet Paradox, Condorcet Jury Theorem, Boolean Composition of Majority+VoterSAT, Opinion mining from Social Networks and Draft publication https://github.com/shrinivaasanka/Krishna_iResearch_DoxygenDocs/blob/master/kuja27_website_mirrored/site/kuja27/IndepthAnalysisOfVariantOfMajorityVotingwithZFAOC_2014.pdf 
 -----------------------------------------------------------------------------------------
-1702.1 New source file AxiomOfChoice_MajorityVoting.py has been added to NeuronRain AstroInfer repositories which simulates a depth-2 majority voting as follow:
+1702.1 New source file AxiomOfChoice_MajorityVoting.py has been added to NeuronRain AstroInfer repositories which simulates a depth-2 majority voting as follows:
 	1702.1.1 Function axiom_of_choice_majority_voting(constituencies) accepts a set of constituency sets of electorates (or candidates in each constituency) - each voter or candidate in a constituency array is identified by a unique number
 	1702.1.2 Constituencies set is iterated and an element of random index is chosen from each constituency.  
 	1702.1.3 Earlier set of chosen random candidate indices from all constituencies simulates a democratic election in which voters in each constituency elect a representative to a lower house. 
@@ -27779,3 +27779,7 @@ References:
 1702.3 It can be observed that polynomial interpolated for chosen candidate set earlier reveals the overall pattern underlying the voting across all constituencies compromising the secret ballot indirectly. 
 1702.4 Earlier simulation employs random selection and does not choose candidate in each constituency according to merit. But merit based ranking based on preferences suffers from Condorcet Paradox - https://en.wikipedia.org/wiki/Condorcet_paradox - that allows circular reasoning for 3 or more contestants leading to a deadlock in electing a unique winning candidate based on pure merit ranking (Search engine ranking version of Condorcet Paradox through Partial Ordered Ranking is demonstrated in sections 626 and 1427 earlier). 
 1702.5 Condorcet Paradox might imply hardness or undecidability in finding a merit-based choice function polynomial as postulated by Axiom of Choice which was easy by polynomial interpolation in earlier random social choice. For example, ranking each candidate in a constituency by educational qualification, credentials et al might end up in circular inferences in which no candidate emerges clear winner. 
+
+References:
+----------
+1702.6 Zermelo's version of Axiom of Choice - Transversal or Choice set - https://plato.stanford.edu/entries/axiom-choice/
