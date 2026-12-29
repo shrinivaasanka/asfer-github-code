@@ -27331,6 +27331,10 @@ References:
 1661.2 OpenAI model has been upgraded to GPT-5.4 in argument to OpenAIQuestionAnswering(). ChatGPT response is pretty printed from chat_completion.choices[0].message.content and returned for processing by all dependendent code - AI people analytics, AI opinion sentiment mining etc.,
 1661.3 An example query - python3.7 QuestionAnswering.py "List of all Manufacturing and IT R&D companies in Chennai metropolitan area" - is answered in testlogs/QuestionAnswering.OpenAI.log.5April2026  
 
+References:
+-----------
+1661.4 Related query and answer from ChatGPT GUI prompt - https://github.com/shrinivaasanka/asfer-github-code/blob/6f61845dd7226519b1c2367fbec554dfdee3bda3/python-src/testlogs/GCCs%20and%20GDP%20of%20Chennai%20metropolitan%20area%20-%20latest%20ChatGPT%20estimate.pdf
+
 -------------------------------------------------------------------------------------------------
 1662. (THEORY and FEATURE) Social Network Analysis - OpenAI GPT-5.4 news article opinion mining and sentiment analysis - related to Section 588,1380,1406,1407,1408,1409,1410,1411,1430,1483 and all sections on Majority Voting, Approximate Majority,Election analytics-Psephology-Opinion polls,Reservoir Sampling,Topic detection and tracking,Social network analysis and People analytics from Twitter-Facebook-LinkedIn-PIPL streams, Large Scale Visuals-Analyzing Audio-Visuals for sentiment (Movies,YouTube) by LIWC-Empath, Drone Electronic Voting Machines-Multipolar voting, KLL Sketch-Quantile and Histogram Approximations, Opinion poll sampling - 7 April 2026 
 --------------------------------------------------------------------------------------------------
