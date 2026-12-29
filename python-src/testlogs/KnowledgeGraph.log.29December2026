@@ -1,0 +1,1213 @@
+Nodes: 308060
+Edges: 8436366
+Density: 8.88968148006536e-05
+Top indegree theorems: [('OfNat.ofNat', 89936), ('Eq.refl', 69580), ('DFunLike.coe', 65437), ('Membership.mem', 63530), ('Eq.mpr', 62942), ('Set', 59997), ('Eq.trans', 58686), ('Semiring.toNonAssocSemiring', 56019), ('of_eq_true', 48801), ('PartialOrder.toPreorder', 48295), ("congrFun'", 45516), ('CategoryTheory.Category', 44487), ('Zero.toOfNat0', 43832), ('LE.le', 42836), ('Eq.symm', 42542), ('instOfNatNat', 42069), ('CommSemiring.toSemiring', 42069), ('CategoryTheory.Category.toCategoryStruct', 40988), ('CategoryTheory.CategoryStruct.toQuiver', 38492), ('Preorder.toLE', 38221)]
+Page Rank of Mathlib - top centrality theorems: [('CategoryTheory.Category.mk', 0.015091034714229767), ('OfNat.mk', 0.014490647536620235), ('outParam', 0.013995885399904), ('OfNat', 0.012532036979223499), ('CategoryTheory.Category', 0.012266709079337624), ('Eq.refl', 0.010550857452376286), ('Quiver', 0.009713298660206449), ('Quiver.mk', 0.009474907600551363), ('LE', 0.00842835578931755), ('LE.mk', 0.008364151116853381), ('Set', 0.008195085540272342), ('CategoryTheory.CategoryStruct', 0.007387693327014199), ('Quiver.Hom', 0.0066692096228847045), ('CategoryTheory.CategoryStruct.mk', 0.006580785690890182), ('OfNat.ofNat', 0.005923933424607535), ('Iff.intro', 0.005512967432812468), ('Zero.mk', 0.005428119072223131), ('CategoryTheory.CategoryStruct.toQuiver', 0.005357202041893633), ('Zero', 0.005341653408019008), ('Mul', 0.005123916958249177)]
+source: Commute.exp_right
+destination: Commute.exp_right
+Shortest path between  Commute.exp_right  and  Commute.exp_right : ['Commute.exp_right']
+source: Commute.exp_right
+destination: Eq.mpr
+Shortest path between  Commute.exp_right  and  Eq.mpr : ['Commute.exp_right', 'Eq.mpr']
+source: Commute.exp_right
+destination: Algebra.to_smulCommClass
+Shortest path between  Commute.exp_right  and  Algebra.to_smulCommClass : ['Commute.exp_right', 'Algebra.to_smulCommClass']
+source: Commute.exp_right
+destination: instHSMul
+Shortest path between  Commute.exp_right  and  instHSMul : ['Commute.exp_right', 'instHSMul']
+source: Commute.exp_right
+destination: IsScalarTower.right
+Shortest path between  Commute.exp_right  and  IsScalarTower.right : ['Commute.exp_right', 'IsScalarTower.right']
+source: Commute.exp_right
+destination: DivisionCommMonoid.toDivisionMonoid
+Shortest path between  Commute.exp_right  and  DivisionCommMonoid.toDivisionMonoid : ['Commute.exp_right', 'DivisionCommMonoid.toDivisionMonoid']
+source: Commute.exp_right
+destination: Commute.pow_right
+Shortest path between  Commute.exp_right  and  Commute.pow_right : ['Commute.exp_right', 'Commute.pow_right']
+source: Commute.exp_right
+destination: DivInvOneMonoid.toInvOneClass
+Shortest path between  Commute.exp_right  and  DivInvOneMonoid.toInvOneClass : ['Commute.exp_right', 'DivInvOneMonoid.toInvOneClass']
+source: Commute.exp_right
+destination: Ring.toNonAssocRing
+Shortest path between  Commute.exp_right  and  Ring.toNonAssocRing : ['Commute.exp_right', 'Ring.toNonAssocRing']
+source: Commute.exp_right
+destination: IsTopologicalRing.toIsTopologicalSemiring
+Shortest path between  Commute.exp_right  and  IsTopologicalRing.toIsTopologicalSemiring : ['Commute.exp_right', 'IsTopologicalRing.toIsTopologicalSemiring']
+source: Commute.exp_right
+destination: Monoid.toMulOneClass
+Shortest path between  Commute.exp_right  and  Monoid.toMulOneClass : ['Commute.exp_right', 'Monoid.toMulOneClass']
+source: Commute.exp_right
+destination: NormedSpace.exp_eq_tsum
+Shortest path between  Commute.exp_right  and  NormedSpace.exp_eq_tsum : ['Commute.exp_right', 'NormedSpace.exp_eq_tsum']
+source: Commute.exp_right
+destination: NormedSpace.exp
+Shortest path between  Commute.exp_right  and  NormedSpace.exp : ['Commute.exp_right', 'NormedSpace.exp']
+source: Commute.exp_right
+destination: Rat
+Shortest path between  Commute.exp_right  and  Rat : ['Commute.exp_right', 'Rat']
+source: Commute.exp_right
+destination: AddGroupWithOne.toAddMonoidWithOne
+Shortest path between  Commute.exp_right  and  AddGroupWithOne.toAddMonoidWithOne : ['Commute.exp_right', 'AddGroupWithOne.toAddMonoidWithOne']
+source: Commute.exp_right
+destination: Algebra
+Shortest path between  Commute.exp_right  and  Algebra : ['Commute.exp_right', 'Algebra']
+source: Commute.exp_right
+destination: Classical.propDecidable
+Shortest path between  Commute.exp_right  and  Classical.propDecidable : ['Commute.exp_right', 'Classical.propDecidable']
+source: Commute.exp_right
+destination: Commute
+Shortest path between  Commute.exp_right  and  Commute : ['Commute.exp_right', 'Commute']
+source: Commute.exp_right
+destination: Rat.commSemiring
+Shortest path between  Commute.exp_right  and  Rat.commSemiring : ['Commute.exp_right', 'Rat.commSemiring']
+source: Commute.exp_right
+destination: Algebra.toSMul
+Shortest path between  Commute.exp_right  and  Algebra.toSMul : ['Commute.exp_right', 'Algebra.toSMul']
+source: Eq.mpr
+destination: Commute.exp_right
+No path between Eq.mpr and Commute.exp_right.
+source: Eq.mpr
+destination: Eq.mpr
+Shortest path between  Eq.mpr  and  Eq.mpr : ['Eq.mpr']
+source: Eq.mpr
+destination: Algebra.to_smulCommClass
+No path between Eq.mpr and Algebra.to_smulCommClass.
+source: Eq.mpr
+destination: instHSMul
+No path between Eq.mpr and instHSMul.
+source: Eq.mpr
+destination: IsScalarTower.right
+No path between Eq.mpr and IsScalarTower.right.
+source: Eq.mpr
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Eq.mpr and DivisionCommMonoid.toDivisionMonoid.
+source: Eq.mpr
+destination: Commute.pow_right
+No path between Eq.mpr and Commute.pow_right.
+source: Eq.mpr
+destination: DivInvOneMonoid.toInvOneClass
+No path between Eq.mpr and DivInvOneMonoid.toInvOneClass.
+source: Eq.mpr
+destination: Ring.toNonAssocRing
+No path between Eq.mpr and Ring.toNonAssocRing.
+source: Eq.mpr
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Eq.mpr and IsTopologicalRing.toIsTopologicalSemiring.
+source: Eq.mpr
+destination: Monoid.toMulOneClass
+No path between Eq.mpr and Monoid.toMulOneClass.
+source: Eq.mpr
+destination: NormedSpace.exp_eq_tsum
+No path between Eq.mpr and NormedSpace.exp_eq_tsum.
+source: Eq.mpr
+destination: NormedSpace.exp
+No path between Eq.mpr and NormedSpace.exp.
+source: Eq.mpr
+destination: Rat
+No path between Eq.mpr and Rat.
+source: Eq.mpr
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Eq.mpr and AddGroupWithOne.toAddMonoidWithOne.
+source: Eq.mpr
+destination: Algebra
+No path between Eq.mpr and Algebra.
+source: Eq.mpr
+destination: Classical.propDecidable
+No path between Eq.mpr and Classical.propDecidable.
+source: Eq.mpr
+destination: Commute
+No path between Eq.mpr and Commute.
+source: Eq.mpr
+destination: Rat.commSemiring
+No path between Eq.mpr and Rat.commSemiring.
+source: Eq.mpr
+destination: Algebra.toSMul
+No path between Eq.mpr and Algebra.toSMul.
+source: Algebra.to_smulCommClass
+destination: Commute.exp_right
+No path between Algebra.to_smulCommClass and Commute.exp_right.
+source: Algebra.to_smulCommClass
+destination: Eq.mpr
+Shortest path between  Algebra.to_smulCommClass  and  Eq.mpr : ['Algebra.to_smulCommClass', 'IsScalarTower.right', 'Eq.mpr']
+source: Algebra.to_smulCommClass
+destination: Algebra.to_smulCommClass
+Shortest path between  Algebra.to_smulCommClass  and  Algebra.to_smulCommClass : ['Algebra.to_smulCommClass']
+source: Algebra.to_smulCommClass
+destination: instHSMul
+Shortest path between  Algebra.to_smulCommClass  and  instHSMul : ['Algebra.to_smulCommClass', 'IsScalarTower.right', 'instHSMul']
+source: Algebra.to_smulCommClass
+destination: IsScalarTower.right
+Shortest path between  Algebra.to_smulCommClass  and  IsScalarTower.right : ['Algebra.to_smulCommClass', 'IsScalarTower.right']
+source: Algebra.to_smulCommClass
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Algebra.to_smulCommClass and DivisionCommMonoid.toDivisionMonoid.
+source: Algebra.to_smulCommClass
+destination: Commute.pow_right
+No path between Algebra.to_smulCommClass and Commute.pow_right.
+source: Algebra.to_smulCommClass
+destination: DivInvOneMonoid.toInvOneClass
+No path between Algebra.to_smulCommClass and DivInvOneMonoid.toInvOneClass.
+source: Algebra.to_smulCommClass
+destination: Ring.toNonAssocRing
+No path between Algebra.to_smulCommClass and Ring.toNonAssocRing.
+source: Algebra.to_smulCommClass
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Algebra.to_smulCommClass and IsTopologicalRing.toIsTopologicalSemiring.
+source: Algebra.to_smulCommClass
+destination: Monoid.toMulOneClass
+Shortest path between  Algebra.to_smulCommClass  and  Monoid.toMulOneClass : ['Algebra.to_smulCommClass', 'IsScalarTower.to_smulCommClass', 'Monoid.toMulOneClass']
+source: Algebra.to_smulCommClass
+destination: NormedSpace.exp_eq_tsum
+No path between Algebra.to_smulCommClass and NormedSpace.exp_eq_tsum.
+source: Algebra.to_smulCommClass
+destination: NormedSpace.exp
+No path between Algebra.to_smulCommClass and NormedSpace.exp.
+source: Algebra.to_smulCommClass
+destination: Rat
+No path between Algebra.to_smulCommClass and Rat.
+source: Algebra.to_smulCommClass
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Algebra.to_smulCommClass and AddGroupWithOne.toAddMonoidWithOne.
+source: Algebra.to_smulCommClass
+destination: Algebra
+Shortest path between  Algebra.to_smulCommClass  and  Algebra : ['Algebra.to_smulCommClass', 'Algebra']
+source: Algebra.to_smulCommClass
+destination: Classical.propDecidable
+No path between Algebra.to_smulCommClass and Classical.propDecidable.
+source: Algebra.to_smulCommClass
+destination: Commute
+No path between Algebra.to_smulCommClass and Commute.
+source: Algebra.to_smulCommClass
+destination: Rat.commSemiring
+No path between Algebra.to_smulCommClass and Rat.commSemiring.
+source: Algebra.to_smulCommClass
+destination: Algebra.toSMul
+Shortest path between  Algebra.to_smulCommClass  and  Algebra.toSMul : ['Algebra.to_smulCommClass', 'Algebra.toSMul']
+source: instHSMul
+destination: Commute.exp_right
+No path between instHSMul and Commute.exp_right.
+source: instHSMul
+destination: Eq.mpr
+No path between instHSMul and Eq.mpr.
+source: instHSMul
+destination: Algebra.to_smulCommClass
+No path between instHSMul and Algebra.to_smulCommClass.
+source: instHSMul
+destination: instHSMul
+Shortest path between  instHSMul  and  instHSMul : ['instHSMul']
+source: instHSMul
+destination: IsScalarTower.right
+No path between instHSMul and IsScalarTower.right.
+source: instHSMul
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between instHSMul and DivisionCommMonoid.toDivisionMonoid.
+source: instHSMul
+destination: Commute.pow_right
+No path between instHSMul and Commute.pow_right.
+source: instHSMul
+destination: DivInvOneMonoid.toInvOneClass
+No path between instHSMul and DivInvOneMonoid.toInvOneClass.
+source: instHSMul
+destination: Ring.toNonAssocRing
+No path between instHSMul and Ring.toNonAssocRing.
+source: instHSMul
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between instHSMul and IsTopologicalRing.toIsTopologicalSemiring.
+source: instHSMul
+destination: Monoid.toMulOneClass
+No path between instHSMul and Monoid.toMulOneClass.
+source: instHSMul
+destination: NormedSpace.exp_eq_tsum
+No path between instHSMul and NormedSpace.exp_eq_tsum.
+source: instHSMul
+destination: NormedSpace.exp
+No path between instHSMul and NormedSpace.exp.
+source: instHSMul
+destination: Rat
+No path between instHSMul and Rat.
+source: instHSMul
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between instHSMul and AddGroupWithOne.toAddMonoidWithOne.
+source: instHSMul
+destination: Algebra
+No path between instHSMul and Algebra.
+source: instHSMul
+destination: Classical.propDecidable
+No path between instHSMul and Classical.propDecidable.
+source: instHSMul
+destination: Commute
+No path between instHSMul and Commute.
+source: instHSMul
+destination: Rat.commSemiring
+No path between instHSMul and Rat.commSemiring.
+source: instHSMul
+destination: Algebra.toSMul
+No path between instHSMul and Algebra.toSMul.
+source: IsScalarTower.right
+destination: Commute.exp_right
+No path between IsScalarTower.right and Commute.exp_right.
+source: IsScalarTower.right
+destination: Eq.mpr
+Shortest path between  IsScalarTower.right  and  Eq.mpr : ['IsScalarTower.right', 'Eq.mpr']
+source: IsScalarTower.right
+destination: Algebra.to_smulCommClass
+No path between IsScalarTower.right and Algebra.to_smulCommClass.
+source: IsScalarTower.right
+destination: instHSMul
+Shortest path between  IsScalarTower.right  and  instHSMul : ['IsScalarTower.right', 'instHSMul']
+source: IsScalarTower.right
+destination: IsScalarTower.right
+Shortest path between  IsScalarTower.right  and  IsScalarTower.right : ['IsScalarTower.right']
+source: IsScalarTower.right
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between IsScalarTower.right and DivisionCommMonoid.toDivisionMonoid.
+source: IsScalarTower.right
+destination: Commute.pow_right
+No path between IsScalarTower.right and Commute.pow_right.
+source: IsScalarTower.right
+destination: DivInvOneMonoid.toInvOneClass
+No path between IsScalarTower.right and DivInvOneMonoid.toInvOneClass.
+source: IsScalarTower.right
+destination: Ring.toNonAssocRing
+No path between IsScalarTower.right and Ring.toNonAssocRing.
+source: IsScalarTower.right
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between IsScalarTower.right and IsTopologicalRing.toIsTopologicalSemiring.
+source: IsScalarTower.right
+destination: Monoid.toMulOneClass
+No path between IsScalarTower.right and Monoid.toMulOneClass.
+source: IsScalarTower.right
+destination: NormedSpace.exp_eq_tsum
+No path between IsScalarTower.right and NormedSpace.exp_eq_tsum.
+source: IsScalarTower.right
+destination: NormedSpace.exp
+No path between IsScalarTower.right and NormedSpace.exp.
+source: IsScalarTower.right
+destination: Rat
+No path between IsScalarTower.right and Rat.
+source: IsScalarTower.right
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between IsScalarTower.right and AddGroupWithOne.toAddMonoidWithOne.
+source: IsScalarTower.right
+destination: Algebra
+Shortest path between  IsScalarTower.right  and  Algebra : ['IsScalarTower.right', 'Algebra']
+source: IsScalarTower.right
+destination: Classical.propDecidable
+No path between IsScalarTower.right and Classical.propDecidable.
+source: IsScalarTower.right
+destination: Commute
+No path between IsScalarTower.right and Commute.
+source: IsScalarTower.right
+destination: Rat.commSemiring
+No path between IsScalarTower.right and Rat.commSemiring.
+source: IsScalarTower.right
+destination: Algebra.toSMul
+Shortest path between  IsScalarTower.right  and  Algebra.toSMul : ['IsScalarTower.right', 'Algebra.toSMul']
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Commute.exp_right
+No path between DivisionCommMonoid.toDivisionMonoid and Commute.exp_right.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Eq.mpr
+No path between DivisionCommMonoid.toDivisionMonoid and Eq.mpr.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Algebra.to_smulCommClass
+No path between DivisionCommMonoid.toDivisionMonoid and Algebra.to_smulCommClass.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: instHSMul
+No path between DivisionCommMonoid.toDivisionMonoid and instHSMul.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: IsScalarTower.right
+No path between DivisionCommMonoid.toDivisionMonoid and IsScalarTower.right.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: DivisionCommMonoid.toDivisionMonoid
+Shortest path between  DivisionCommMonoid.toDivisionMonoid  and  DivisionCommMonoid.toDivisionMonoid : ['DivisionCommMonoid.toDivisionMonoid']
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Commute.pow_right
+No path between DivisionCommMonoid.toDivisionMonoid and Commute.pow_right.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: DivInvOneMonoid.toInvOneClass
+No path between DivisionCommMonoid.toDivisionMonoid and DivInvOneMonoid.toInvOneClass.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Ring.toNonAssocRing
+No path between DivisionCommMonoid.toDivisionMonoid and Ring.toNonAssocRing.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between DivisionCommMonoid.toDivisionMonoid and IsTopologicalRing.toIsTopologicalSemiring.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Monoid.toMulOneClass
+No path between DivisionCommMonoid.toDivisionMonoid and Monoid.toMulOneClass.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: NormedSpace.exp_eq_tsum
+No path between DivisionCommMonoid.toDivisionMonoid and NormedSpace.exp_eq_tsum.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: NormedSpace.exp
+No path between DivisionCommMonoid.toDivisionMonoid and NormedSpace.exp.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Rat
+No path between DivisionCommMonoid.toDivisionMonoid and Rat.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between DivisionCommMonoid.toDivisionMonoid and AddGroupWithOne.toAddMonoidWithOne.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Algebra
+No path between DivisionCommMonoid.toDivisionMonoid and Algebra.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Classical.propDecidable
+No path between DivisionCommMonoid.toDivisionMonoid and Classical.propDecidable.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Commute
+No path between DivisionCommMonoid.toDivisionMonoid and Commute.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Rat.commSemiring
+No path between DivisionCommMonoid.toDivisionMonoid and Rat.commSemiring.
+source: DivisionCommMonoid.toDivisionMonoid
+destination: Algebra.toSMul
+No path between DivisionCommMonoid.toDivisionMonoid and Algebra.toSMul.
+source: Commute.pow_right
+destination: Commute.exp_right
+No path between Commute.pow_right and Commute.exp_right.
+source: Commute.pow_right
+destination: Eq.mpr
+Shortest path between  Commute.pow_right  and  Eq.mpr : ['Commute.pow_right', 'SemiconjBy.pow_right', 'Eq.mpr']
+source: Commute.pow_right
+destination: Algebra.to_smulCommClass
+No path between Commute.pow_right and Algebra.to_smulCommClass.
+source: Commute.pow_right
+destination: instHSMul
+No path between Commute.pow_right and instHSMul.
+source: Commute.pow_right
+destination: IsScalarTower.right
+No path between Commute.pow_right and IsScalarTower.right.
+source: Commute.pow_right
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Commute.pow_right and DivisionCommMonoid.toDivisionMonoid.
+source: Commute.pow_right
+destination: Commute.pow_right
+Shortest path between  Commute.pow_right  and  Commute.pow_right : ['Commute.pow_right']
+source: Commute.pow_right
+destination: DivInvOneMonoid.toInvOneClass
+No path between Commute.pow_right and DivInvOneMonoid.toInvOneClass.
+source: Commute.pow_right
+destination: Ring.toNonAssocRing
+No path between Commute.pow_right and Ring.toNonAssocRing.
+source: Commute.pow_right
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Commute.pow_right and IsTopologicalRing.toIsTopologicalSemiring.
+source: Commute.pow_right
+destination: Monoid.toMulOneClass
+Shortest path between  Commute.pow_right  and  Monoid.toMulOneClass : ['Commute.pow_right', 'Monoid.toMulOneClass']
+source: Commute.pow_right
+destination: NormedSpace.exp_eq_tsum
+No path between Commute.pow_right and NormedSpace.exp_eq_tsum.
+source: Commute.pow_right
+destination: NormedSpace.exp
+No path between Commute.pow_right and NormedSpace.exp.
+source: Commute.pow_right
+destination: Rat
+No path between Commute.pow_right and Rat.
+source: Commute.pow_right
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Commute.pow_right and AddGroupWithOne.toAddMonoidWithOne.
+source: Commute.pow_right
+destination: Algebra
+No path between Commute.pow_right and Algebra.
+source: Commute.pow_right
+destination: Classical.propDecidable
+No path between Commute.pow_right and Classical.propDecidable.
+source: Commute.pow_right
+destination: Commute
+Shortest path between  Commute.pow_right  and  Commute : ['Commute.pow_right', 'Commute']
+source: Commute.pow_right
+destination: Rat.commSemiring
+No path between Commute.pow_right and Rat.commSemiring.
+source: Commute.pow_right
+destination: Algebra.toSMul
+No path between Commute.pow_right and Algebra.toSMul.
+source: DivInvOneMonoid.toInvOneClass
+destination: Commute.exp_right
+No path between DivInvOneMonoid.toInvOneClass and Commute.exp_right.
+source: DivInvOneMonoid.toInvOneClass
+destination: Eq.mpr
+No path between DivInvOneMonoid.toInvOneClass and Eq.mpr.
+source: DivInvOneMonoid.toInvOneClass
+destination: Algebra.to_smulCommClass
+No path between DivInvOneMonoid.toInvOneClass and Algebra.to_smulCommClass.
+source: DivInvOneMonoid.toInvOneClass
+destination: instHSMul
+No path between DivInvOneMonoid.toInvOneClass and instHSMul.
+source: DivInvOneMonoid.toInvOneClass
+destination: IsScalarTower.right
+No path between DivInvOneMonoid.toInvOneClass and IsScalarTower.right.
+source: DivInvOneMonoid.toInvOneClass
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between DivInvOneMonoid.toInvOneClass and DivisionCommMonoid.toDivisionMonoid.
+source: DivInvOneMonoid.toInvOneClass
+destination: Commute.pow_right
+No path between DivInvOneMonoid.toInvOneClass and Commute.pow_right.
+source: DivInvOneMonoid.toInvOneClass
+destination: DivInvOneMonoid.toInvOneClass
+Shortest path between  DivInvOneMonoid.toInvOneClass  and  DivInvOneMonoid.toInvOneClass : ['DivInvOneMonoid.toInvOneClass']
+source: DivInvOneMonoid.toInvOneClass
+destination: Ring.toNonAssocRing
+No path between DivInvOneMonoid.toInvOneClass and Ring.toNonAssocRing.
+source: DivInvOneMonoid.toInvOneClass
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between DivInvOneMonoid.toInvOneClass and IsTopologicalRing.toIsTopologicalSemiring.
+source: DivInvOneMonoid.toInvOneClass
+destination: Monoid.toMulOneClass
+No path between DivInvOneMonoid.toInvOneClass and Monoid.toMulOneClass.
+source: DivInvOneMonoid.toInvOneClass
+destination: NormedSpace.exp_eq_tsum
+No path between DivInvOneMonoid.toInvOneClass and NormedSpace.exp_eq_tsum.
+source: DivInvOneMonoid.toInvOneClass
+destination: NormedSpace.exp
+No path between DivInvOneMonoid.toInvOneClass and NormedSpace.exp.
+source: DivInvOneMonoid.toInvOneClass
+destination: Rat
+No path between DivInvOneMonoid.toInvOneClass and Rat.
+source: DivInvOneMonoid.toInvOneClass
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between DivInvOneMonoid.toInvOneClass and AddGroupWithOne.toAddMonoidWithOne.
+source: DivInvOneMonoid.toInvOneClass
+destination: Algebra
+No path between DivInvOneMonoid.toInvOneClass and Algebra.
+source: DivInvOneMonoid.toInvOneClass
+destination: Classical.propDecidable
+No path between DivInvOneMonoid.toInvOneClass and Classical.propDecidable.
+source: DivInvOneMonoid.toInvOneClass
+destination: Commute
+No path between DivInvOneMonoid.toInvOneClass and Commute.
+source: DivInvOneMonoid.toInvOneClass
+destination: Rat.commSemiring
+No path between DivInvOneMonoid.toInvOneClass and Rat.commSemiring.
+source: DivInvOneMonoid.toInvOneClass
+destination: Algebra.toSMul
+No path between DivInvOneMonoid.toInvOneClass and Algebra.toSMul.
+source: Ring.toNonAssocRing
+destination: Commute.exp_right
+No path between Ring.toNonAssocRing and Commute.exp_right.
+source: Ring.toNonAssocRing
+destination: Eq.mpr
+No path between Ring.toNonAssocRing and Eq.mpr.
+source: Ring.toNonAssocRing
+destination: Algebra.to_smulCommClass
+No path between Ring.toNonAssocRing and Algebra.to_smulCommClass.
+source: Ring.toNonAssocRing
+destination: instHSMul
+No path between Ring.toNonAssocRing and instHSMul.
+source: Ring.toNonAssocRing
+destination: IsScalarTower.right
+No path between Ring.toNonAssocRing and IsScalarTower.right.
+source: Ring.toNonAssocRing
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Ring.toNonAssocRing and DivisionCommMonoid.toDivisionMonoid.
+source: Ring.toNonAssocRing
+destination: Commute.pow_right
+No path between Ring.toNonAssocRing and Commute.pow_right.
+source: Ring.toNonAssocRing
+destination: DivInvOneMonoid.toInvOneClass
+No path between Ring.toNonAssocRing and DivInvOneMonoid.toInvOneClass.
+source: Ring.toNonAssocRing
+destination: Ring.toNonAssocRing
+Shortest path between  Ring.toNonAssocRing  and  Ring.toNonAssocRing : ['Ring.toNonAssocRing']
+source: Ring.toNonAssocRing
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Ring.toNonAssocRing and IsTopologicalRing.toIsTopologicalSemiring.
+source: Ring.toNonAssocRing
+destination: Monoid.toMulOneClass
+No path between Ring.toNonAssocRing and Monoid.toMulOneClass.
+source: Ring.toNonAssocRing
+destination: NormedSpace.exp_eq_tsum
+No path between Ring.toNonAssocRing and NormedSpace.exp_eq_tsum.
+source: Ring.toNonAssocRing
+destination: NormedSpace.exp
+No path between Ring.toNonAssocRing and NormedSpace.exp.
+source: Ring.toNonAssocRing
+destination: Rat
+No path between Ring.toNonAssocRing and Rat.
+source: Ring.toNonAssocRing
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Ring.toNonAssocRing and AddGroupWithOne.toAddMonoidWithOne.
+source: Ring.toNonAssocRing
+destination: Algebra
+No path between Ring.toNonAssocRing and Algebra.
+source: Ring.toNonAssocRing
+destination: Classical.propDecidable
+No path between Ring.toNonAssocRing and Classical.propDecidable.
+source: Ring.toNonAssocRing
+destination: Commute
+No path between Ring.toNonAssocRing and Commute.
+source: Ring.toNonAssocRing
+destination: Rat.commSemiring
+No path between Ring.toNonAssocRing and Rat.commSemiring.
+source: Ring.toNonAssocRing
+destination: Algebra.toSMul
+No path between Ring.toNonAssocRing and Algebra.toSMul.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Commute.exp_right
+No path between IsTopologicalRing.toIsTopologicalSemiring and Commute.exp_right.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Eq.mpr
+Shortest path between  IsTopologicalRing.toIsTopologicalSemiring  and  Eq.mpr : ['IsTopologicalRing.toIsTopologicalSemiring', 'IsTopologicalSemiring', 'IsTopologicalSemiring.mk', 'ContinuousMul', 'ContinuousMul.mk', 'instTopologicalSpaceProd', 'TopologicalSpace.instCompleteLattice', 'Set.instCompleteAtomicBooleanAlgebra', 'Set.instBooleanAlgebra', 'Prop.instBooleanAlgebra', 'Classical.em', 'Eq.mpr']
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Algebra.to_smulCommClass
+No path between IsTopologicalRing.toIsTopologicalSemiring and Algebra.to_smulCommClass.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: instHSMul
+No path between IsTopologicalRing.toIsTopologicalSemiring and instHSMul.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: IsScalarTower.right
+No path between IsTopologicalRing.toIsTopologicalSemiring and IsScalarTower.right.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between IsTopologicalRing.toIsTopologicalSemiring and DivisionCommMonoid.toDivisionMonoid.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Commute.pow_right
+No path between IsTopologicalRing.toIsTopologicalSemiring and Commute.pow_right.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: DivInvOneMonoid.toInvOneClass
+No path between IsTopologicalRing.toIsTopologicalSemiring and DivInvOneMonoid.toInvOneClass.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Ring.toNonAssocRing
+No path between IsTopologicalRing.toIsTopologicalSemiring and Ring.toNonAssocRing.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: IsTopologicalRing.toIsTopologicalSemiring
+Shortest path between  IsTopologicalRing.toIsTopologicalSemiring  and  IsTopologicalRing.toIsTopologicalSemiring : ['IsTopologicalRing.toIsTopologicalSemiring']
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Monoid.toMulOneClass
+No path between IsTopologicalRing.toIsTopologicalSemiring and Monoid.toMulOneClass.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: NormedSpace.exp_eq_tsum
+No path between IsTopologicalRing.toIsTopologicalSemiring and NormedSpace.exp_eq_tsum.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: NormedSpace.exp
+No path between IsTopologicalRing.toIsTopologicalSemiring and NormedSpace.exp.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Rat
+No path between IsTopologicalRing.toIsTopologicalSemiring and Rat.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between IsTopologicalRing.toIsTopologicalSemiring and AddGroupWithOne.toAddMonoidWithOne.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Algebra
+No path between IsTopologicalRing.toIsTopologicalSemiring and Algebra.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Classical.propDecidable
+No path between IsTopologicalRing.toIsTopologicalSemiring and Classical.propDecidable.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Commute
+No path between IsTopologicalRing.toIsTopologicalSemiring and Commute.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Rat.commSemiring
+No path between IsTopologicalRing.toIsTopologicalSemiring and Rat.commSemiring.
+source: IsTopologicalRing.toIsTopologicalSemiring
+destination: Algebra.toSMul
+No path between IsTopologicalRing.toIsTopologicalSemiring and Algebra.toSMul.
+source: Monoid.toMulOneClass
+destination: Commute.exp_right
+No path between Monoid.toMulOneClass and Commute.exp_right.
+source: Monoid.toMulOneClass
+destination: Eq.mpr
+No path between Monoid.toMulOneClass and Eq.mpr.
+source: Monoid.toMulOneClass
+destination: Algebra.to_smulCommClass
+No path between Monoid.toMulOneClass and Algebra.to_smulCommClass.
+source: Monoid.toMulOneClass
+destination: instHSMul
+No path between Monoid.toMulOneClass and instHSMul.
+source: Monoid.toMulOneClass
+destination: IsScalarTower.right
+No path between Monoid.toMulOneClass and IsScalarTower.right.
+source: Monoid.toMulOneClass
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Monoid.toMulOneClass and DivisionCommMonoid.toDivisionMonoid.
+source: Monoid.toMulOneClass
+destination: Commute.pow_right
+No path between Monoid.toMulOneClass and Commute.pow_right.
+source: Monoid.toMulOneClass
+destination: DivInvOneMonoid.toInvOneClass
+No path between Monoid.toMulOneClass and DivInvOneMonoid.toInvOneClass.
+source: Monoid.toMulOneClass
+destination: Ring.toNonAssocRing
+No path between Monoid.toMulOneClass and Ring.toNonAssocRing.
+source: Monoid.toMulOneClass
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Monoid.toMulOneClass and IsTopologicalRing.toIsTopologicalSemiring.
+source: Monoid.toMulOneClass
+destination: Monoid.toMulOneClass
+Shortest path between  Monoid.toMulOneClass  and  Monoid.toMulOneClass : ['Monoid.toMulOneClass']
+source: Monoid.toMulOneClass
+destination: NormedSpace.exp_eq_tsum
+No path between Monoid.toMulOneClass and NormedSpace.exp_eq_tsum.
+source: Monoid.toMulOneClass
+destination: NormedSpace.exp
+No path between Monoid.toMulOneClass and NormedSpace.exp.
+source: Monoid.toMulOneClass
+destination: Rat
+No path between Monoid.toMulOneClass and Rat.
+source: Monoid.toMulOneClass
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Monoid.toMulOneClass and AddGroupWithOne.toAddMonoidWithOne.
+source: Monoid.toMulOneClass
+destination: Algebra
+No path between Monoid.toMulOneClass and Algebra.
+source: Monoid.toMulOneClass
+destination: Classical.propDecidable
+No path between Monoid.toMulOneClass and Classical.propDecidable.
+source: Monoid.toMulOneClass
+destination: Commute
+No path between Monoid.toMulOneClass and Commute.
+source: Monoid.toMulOneClass
+destination: Rat.commSemiring
+No path between Monoid.toMulOneClass and Rat.commSemiring.
+source: Monoid.toMulOneClass
+destination: Algebra.toSMul
+No path between Monoid.toMulOneClass and Algebra.toSMul.
+source: NormedSpace.exp_eq_tsum
+destination: Commute.exp_right
+No path between NormedSpace.exp_eq_tsum and Commute.exp_right.
+source: NormedSpace.exp_eq_tsum
+destination: Eq.mpr
+Shortest path between  NormedSpace.exp_eq_tsum  and  Eq.mpr : ['NormedSpace.exp_eq_tsum', 'Eq.mpr']
+source: NormedSpace.exp_eq_tsum
+destination: Algebra.to_smulCommClass
+Shortest path between  NormedSpace.exp_eq_tsum  and  Algebra.to_smulCommClass : ['NormedSpace.exp_eq_tsum', 'Algebra.to_smulCommClass']
+source: NormedSpace.exp_eq_tsum
+destination: instHSMul
+Shortest path between  NormedSpace.exp_eq_tsum  and  instHSMul : ['NormedSpace.exp_eq_tsum', 'instHSMul']
+source: NormedSpace.exp_eq_tsum
+destination: IsScalarTower.right
+Shortest path between  NormedSpace.exp_eq_tsum  and  IsScalarTower.right : ['NormedSpace.exp_eq_tsum', 'Algebra.to_smulCommClass', 'IsScalarTower.right']
+source: NormedSpace.exp_eq_tsum
+destination: DivisionCommMonoid.toDivisionMonoid
+Shortest path between  NormedSpace.exp_eq_tsum  and  DivisionCommMonoid.toDivisionMonoid : ['NormedSpace.exp_eq_tsum', 'DivisionCommMonoid.toDivisionMonoid']
+source: NormedSpace.exp_eq_tsum
+destination: Commute.pow_right
+No path between NormedSpace.exp_eq_tsum and Commute.pow_right.
+source: NormedSpace.exp_eq_tsum
+destination: DivInvOneMonoid.toInvOneClass
+Shortest path between  NormedSpace.exp_eq_tsum  and  DivInvOneMonoid.toInvOneClass : ['NormedSpace.exp_eq_tsum', 'DivInvOneMonoid.toInvOneClass']
+source: NormedSpace.exp_eq_tsum
+destination: Ring.toNonAssocRing
+Shortest path between  NormedSpace.exp_eq_tsum  and  Ring.toNonAssocRing : ['NormedSpace.exp_eq_tsum', 'Ring.toNonAssocRing']
+source: NormedSpace.exp_eq_tsum
+destination: IsTopologicalRing.toIsTopologicalSemiring
+Shortest path between  NormedSpace.exp_eq_tsum  and  IsTopologicalRing.toIsTopologicalSemiring : ['NormedSpace.exp_eq_tsum', 'IsTopologicalRing.toIsTopologicalSemiring']
+source: NormedSpace.exp_eq_tsum
+destination: Monoid.toMulOneClass
+Shortest path between  NormedSpace.exp_eq_tsum  and  Monoid.toMulOneClass : ['NormedSpace.exp_eq_tsum', 'SMulCommClass.continuousConstSMul', 'Monoid.toMulOneClass']
+source: NormedSpace.exp_eq_tsum
+destination: NormedSpace.exp_eq_tsum
+Shortest path between  NormedSpace.exp_eq_tsum  and  NormedSpace.exp_eq_tsum : ['NormedSpace.exp_eq_tsum']
+source: NormedSpace.exp_eq_tsum
+destination: NormedSpace.exp
+Shortest path between  NormedSpace.exp_eq_tsum  and  NormedSpace.exp : ['NormedSpace.exp_eq_tsum', 'NormedSpace.exp']
+source: NormedSpace.exp_eq_tsum
+destination: Rat
+Shortest path between  NormedSpace.exp_eq_tsum  and  Rat : ['NormedSpace.exp_eq_tsum', 'NormedSpace.exp_eq_expSeries_sum', 'Rat']
+source: NormedSpace.exp_eq_tsum
+destination: AddGroupWithOne.toAddMonoidWithOne
+Shortest path between  NormedSpace.exp_eq_tsum  and  AddGroupWithOne.toAddMonoidWithOne : ['NormedSpace.exp_eq_tsum', 'AddGroupWithOne.toAddMonoidWithOne']
+source: NormedSpace.exp_eq_tsum
+destination: Algebra
+Shortest path between  NormedSpace.exp_eq_tsum  and  Algebra : ['NormedSpace.exp_eq_tsum', 'Algebra']
+source: NormedSpace.exp_eq_tsum
+destination: Classical.propDecidable
+Shortest path between  NormedSpace.exp_eq_tsum  and  Classical.propDecidable : ['NormedSpace.exp_eq_tsum', 'NormedSpace.exp_eq_expSeries_sum', 'Classical.propDecidable']
+source: NormedSpace.exp_eq_tsum
+destination: Commute
+Shortest path between  NormedSpace.exp_eq_tsum  and  Commute : ['NormedSpace.exp_eq_tsum', 'NormedSpace.exp_eq_expSeries_sum', 'DivisionRing.toRatAlgebra', 'Rat.cast_commute', 'Commute']
+source: NormedSpace.exp_eq_tsum
+destination: Rat.commSemiring
+Shortest path between  NormedSpace.exp_eq_tsum  and  Rat.commSemiring : ['NormedSpace.exp_eq_tsum', 'NormedSpace.exp_eq_expSeries_sum', 'Rat.commSemiring']
+source: NormedSpace.exp_eq_tsum
+destination: Algebra.toSMul
+Shortest path between  NormedSpace.exp_eq_tsum  and  Algebra.toSMul : ['NormedSpace.exp_eq_tsum', 'Algebra.toSMul']
+source: NormedSpace.exp
+destination: Commute.exp_right
+No path between NormedSpace.exp and Commute.exp_right.
+source: NormedSpace.exp
+destination: Eq.mpr
+Shortest path between  NormedSpace.exp  and  Eq.mpr : ['NormedSpace.exp', 'IsTopologicalRing', 'IsTopologicalRing.mk', 'IsTopologicalSemiring', 'IsTopologicalSemiring.mk', 'ContinuousMul', 'ContinuousMul.mk', 'instTopologicalSpaceProd', 'TopologicalSpace.instCompleteLattice', 'Set.instCompleteAtomicBooleanAlgebra', 'Set.instBooleanAlgebra', 'Prop.instBooleanAlgebra', 'Classical.em', 'Eq.mpr']
+source: NormedSpace.exp
+destination: Algebra.to_smulCommClass
+No path between NormedSpace.exp and Algebra.to_smulCommClass.
+source: NormedSpace.exp
+destination: instHSMul
+No path between NormedSpace.exp and instHSMul.
+source: NormedSpace.exp
+destination: IsScalarTower.right
+No path between NormedSpace.exp and IsScalarTower.right.
+source: NormedSpace.exp
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between NormedSpace.exp and DivisionCommMonoid.toDivisionMonoid.
+source: NormedSpace.exp
+destination: Commute.pow_right
+No path between NormedSpace.exp and Commute.pow_right.
+source: NormedSpace.exp
+destination: DivInvOneMonoid.toInvOneClass
+No path between NormedSpace.exp and DivInvOneMonoid.toInvOneClass.
+source: NormedSpace.exp
+destination: Ring.toNonAssocRing
+Shortest path between  NormedSpace.exp  and  Ring.toNonAssocRing : ['NormedSpace.exp', 'Ring.toNonAssocRing']
+source: NormedSpace.exp
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between NormedSpace.exp and IsTopologicalRing.toIsTopologicalSemiring.
+source: NormedSpace.exp
+destination: Monoid.toMulOneClass
+No path between NormedSpace.exp and Monoid.toMulOneClass.
+source: NormedSpace.exp
+destination: NormedSpace.exp_eq_tsum
+No path between NormedSpace.exp and NormedSpace.exp_eq_tsum.
+source: NormedSpace.exp
+destination: NormedSpace.exp
+Shortest path between  NormedSpace.exp  and  NormedSpace.exp : ['NormedSpace.exp']
+source: NormedSpace.exp
+destination: Rat
+No path between NormedSpace.exp and Rat.
+source: NormedSpace.exp
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between NormedSpace.exp and AddGroupWithOne.toAddMonoidWithOne.
+source: NormedSpace.exp
+destination: Algebra
+No path between NormedSpace.exp and Algebra.
+source: NormedSpace.exp
+destination: Classical.propDecidable
+No path between NormedSpace.exp and Classical.propDecidable.
+source: NormedSpace.exp
+destination: Commute
+No path between NormedSpace.exp and Commute.
+source: NormedSpace.exp
+destination: Rat.commSemiring
+No path between NormedSpace.exp and Rat.commSemiring.
+source: NormedSpace.exp
+destination: Algebra.toSMul
+No path between NormedSpace.exp and Algebra.toSMul.
+source: Rat
+destination: Commute.exp_right
+No path between Rat and Commute.exp_right.
+source: Rat
+destination: Eq.mpr
+No path between Rat and Eq.mpr.
+source: Rat
+destination: Algebra.to_smulCommClass
+No path between Rat and Algebra.to_smulCommClass.
+source: Rat
+destination: instHSMul
+No path between Rat and instHSMul.
+source: Rat
+destination: IsScalarTower.right
+No path between Rat and IsScalarTower.right.
+source: Rat
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Rat and DivisionCommMonoid.toDivisionMonoid.
+source: Rat
+destination: Commute.pow_right
+No path between Rat and Commute.pow_right.
+source: Rat
+destination: DivInvOneMonoid.toInvOneClass
+No path between Rat and DivInvOneMonoid.toInvOneClass.
+source: Rat
+destination: Ring.toNonAssocRing
+No path between Rat and Ring.toNonAssocRing.
+source: Rat
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Rat and IsTopologicalRing.toIsTopologicalSemiring.
+source: Rat
+destination: Monoid.toMulOneClass
+No path between Rat and Monoid.toMulOneClass.
+source: Rat
+destination: NormedSpace.exp_eq_tsum
+No path between Rat and NormedSpace.exp_eq_tsum.
+source: Rat
+destination: NormedSpace.exp
+No path between Rat and NormedSpace.exp.
+source: Rat
+destination: Rat
+Shortest path between  Rat  and  Rat : ['Rat']
+source: Rat
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Rat and AddGroupWithOne.toAddMonoidWithOne.
+source: Rat
+destination: Algebra
+No path between Rat and Algebra.
+source: Rat
+destination: Classical.propDecidable
+No path between Rat and Classical.propDecidable.
+source: Rat
+destination: Commute
+No path between Rat and Commute.
+source: Rat
+destination: Rat.commSemiring
+No path between Rat and Rat.commSemiring.
+source: Rat
+destination: Algebra.toSMul
+No path between Rat and Algebra.toSMul.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Commute.exp_right
+No path between AddGroupWithOne.toAddMonoidWithOne and Commute.exp_right.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Eq.mpr
+No path between AddGroupWithOne.toAddMonoidWithOne and Eq.mpr.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Algebra.to_smulCommClass
+No path between AddGroupWithOne.toAddMonoidWithOne and Algebra.to_smulCommClass.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: instHSMul
+No path between AddGroupWithOne.toAddMonoidWithOne and instHSMul.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: IsScalarTower.right
+No path between AddGroupWithOne.toAddMonoidWithOne and IsScalarTower.right.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between AddGroupWithOne.toAddMonoidWithOne and DivisionCommMonoid.toDivisionMonoid.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Commute.pow_right
+No path between AddGroupWithOne.toAddMonoidWithOne and Commute.pow_right.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: DivInvOneMonoid.toInvOneClass
+No path between AddGroupWithOne.toAddMonoidWithOne and DivInvOneMonoid.toInvOneClass.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Ring.toNonAssocRing
+No path between AddGroupWithOne.toAddMonoidWithOne and Ring.toNonAssocRing.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between AddGroupWithOne.toAddMonoidWithOne and IsTopologicalRing.toIsTopologicalSemiring.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Monoid.toMulOneClass
+No path between AddGroupWithOne.toAddMonoidWithOne and Monoid.toMulOneClass.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: NormedSpace.exp_eq_tsum
+No path between AddGroupWithOne.toAddMonoidWithOne and NormedSpace.exp_eq_tsum.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: NormedSpace.exp
+No path between AddGroupWithOne.toAddMonoidWithOne and NormedSpace.exp.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Rat
+No path between AddGroupWithOne.toAddMonoidWithOne and Rat.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: AddGroupWithOne.toAddMonoidWithOne
+Shortest path between  AddGroupWithOne.toAddMonoidWithOne  and  AddGroupWithOne.toAddMonoidWithOne : ['AddGroupWithOne.toAddMonoidWithOne']
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Algebra
+No path between AddGroupWithOne.toAddMonoidWithOne and Algebra.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Classical.propDecidable
+No path between AddGroupWithOne.toAddMonoidWithOne and Classical.propDecidable.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Commute
+No path between AddGroupWithOne.toAddMonoidWithOne and Commute.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Rat.commSemiring
+No path between AddGroupWithOne.toAddMonoidWithOne and Rat.commSemiring.
+source: AddGroupWithOne.toAddMonoidWithOne
+destination: Algebra.toSMul
+No path between AddGroupWithOne.toAddMonoidWithOne and Algebra.toSMul.
+source: Algebra
+destination: Commute.exp_right
+No path between Algebra and Commute.exp_right.
+source: Algebra
+destination: Eq.mpr
+No path between Algebra and Eq.mpr.
+source: Algebra
+destination: Algebra.to_smulCommClass
+No path between Algebra and Algebra.to_smulCommClass.
+source: Algebra
+destination: instHSMul
+Shortest path between  Algebra  and  instHSMul : ['Algebra', 'Algebra.mk', 'instHSMul']
+source: Algebra
+destination: IsScalarTower.right
+No path between Algebra and IsScalarTower.right.
+source: Algebra
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Algebra and DivisionCommMonoid.toDivisionMonoid.
+source: Algebra
+destination: Commute.pow_right
+No path between Algebra and Commute.pow_right.
+source: Algebra
+destination: DivInvOneMonoid.toInvOneClass
+No path between Algebra and DivInvOneMonoid.toInvOneClass.
+source: Algebra
+destination: Ring.toNonAssocRing
+No path between Algebra and Ring.toNonAssocRing.
+source: Algebra
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Algebra and IsTopologicalRing.toIsTopologicalSemiring.
+source: Algebra
+destination: Monoid.toMulOneClass
+No path between Algebra and Monoid.toMulOneClass.
+source: Algebra
+destination: NormedSpace.exp_eq_tsum
+No path between Algebra and NormedSpace.exp_eq_tsum.
+source: Algebra
+destination: NormedSpace.exp
+No path between Algebra and NormedSpace.exp.
+source: Algebra
+destination: Rat
+No path between Algebra and Rat.
+source: Algebra
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Algebra and AddGroupWithOne.toAddMonoidWithOne.
+source: Algebra
+destination: Algebra
+Shortest path between  Algebra  and  Algebra : ['Algebra']
+source: Algebra
+destination: Classical.propDecidable
+No path between Algebra and Classical.propDecidable.
+source: Algebra
+destination: Commute
+No path between Algebra and Commute.
+source: Algebra
+destination: Rat.commSemiring
+No path between Algebra and Rat.commSemiring.
+source: Algebra
+destination: Algebra.toSMul
+No path between Algebra and Algebra.toSMul.
+source: Classical.propDecidable
+destination: Commute.exp_right
+No path between Classical.propDecidable and Commute.exp_right.
+source: Classical.propDecidable
+destination: Eq.mpr
+No path between Classical.propDecidable and Eq.mpr.
+source: Classical.propDecidable
+destination: Algebra.to_smulCommClass
+No path between Classical.propDecidable and Algebra.to_smulCommClass.
+source: Classical.propDecidable
+destination: instHSMul
+No path between Classical.propDecidable and instHSMul.
+source: Classical.propDecidable
+destination: IsScalarTower.right
+No path between Classical.propDecidable and IsScalarTower.right.
+source: Classical.propDecidable
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Classical.propDecidable and DivisionCommMonoid.toDivisionMonoid.
+source: Classical.propDecidable
+destination: Commute.pow_right
+No path between Classical.propDecidable and Commute.pow_right.
+source: Classical.propDecidable
+destination: DivInvOneMonoid.toInvOneClass
+No path between Classical.propDecidable and DivInvOneMonoid.toInvOneClass.
+source: Classical.propDecidable
+destination: Ring.toNonAssocRing
+No path between Classical.propDecidable and Ring.toNonAssocRing.
+source: Classical.propDecidable
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Classical.propDecidable and IsTopologicalRing.toIsTopologicalSemiring.
+source: Classical.propDecidable
+destination: Monoid.toMulOneClass
+No path between Classical.propDecidable and Monoid.toMulOneClass.
+source: Classical.propDecidable
+destination: NormedSpace.exp_eq_tsum
+No path between Classical.propDecidable and NormedSpace.exp_eq_tsum.
+source: Classical.propDecidable
+destination: NormedSpace.exp
+No path between Classical.propDecidable and NormedSpace.exp.
+source: Classical.propDecidable
+destination: Rat
+No path between Classical.propDecidable and Rat.
+source: Classical.propDecidable
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Classical.propDecidable and AddGroupWithOne.toAddMonoidWithOne.
+source: Classical.propDecidable
+destination: Algebra
+No path between Classical.propDecidable and Algebra.
+source: Classical.propDecidable
+destination: Classical.propDecidable
+Shortest path between  Classical.propDecidable  and  Classical.propDecidable : ['Classical.propDecidable']
+source: Classical.propDecidable
+destination: Commute
+No path between Classical.propDecidable and Commute.
+source: Classical.propDecidable
+destination: Rat.commSemiring
+No path between Classical.propDecidable and Rat.commSemiring.
+source: Classical.propDecidable
+destination: Algebra.toSMul
+No path between Classical.propDecidable and Algebra.toSMul.
+source: Commute
+destination: Commute.exp_right
+No path between Commute and Commute.exp_right.
+source: Commute
+destination: Eq.mpr
+No path between Commute and Eq.mpr.
+source: Commute
+destination: Algebra.to_smulCommClass
+No path between Commute and Algebra.to_smulCommClass.
+source: Commute
+destination: instHSMul
+No path between Commute and instHSMul.
+source: Commute
+destination: IsScalarTower.right
+No path between Commute and IsScalarTower.right.
+source: Commute
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Commute and DivisionCommMonoid.toDivisionMonoid.
+source: Commute
+destination: Commute.pow_right
+No path between Commute and Commute.pow_right.
+source: Commute
+destination: DivInvOneMonoid.toInvOneClass
+No path between Commute and DivInvOneMonoid.toInvOneClass.
+source: Commute
+destination: Ring.toNonAssocRing
+No path between Commute and Ring.toNonAssocRing.
+source: Commute
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Commute and IsTopologicalRing.toIsTopologicalSemiring.
+source: Commute
+destination: Monoid.toMulOneClass
+No path between Commute and Monoid.toMulOneClass.
+source: Commute
+destination: NormedSpace.exp_eq_tsum
+No path between Commute and NormedSpace.exp_eq_tsum.
+source: Commute
+destination: NormedSpace.exp
+No path between Commute and NormedSpace.exp.
+source: Commute
+destination: Rat
+No path between Commute and Rat.
+source: Commute
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Commute and AddGroupWithOne.toAddMonoidWithOne.
+source: Commute
+destination: Algebra
+No path between Commute and Algebra.
+source: Commute
+destination: Classical.propDecidable
+No path between Commute and Classical.propDecidable.
+source: Commute
+destination: Commute
+Shortest path between  Commute  and  Commute : ['Commute']
+source: Commute
+destination: Rat.commSemiring
+No path between Commute and Rat.commSemiring.
+source: Commute
+destination: Algebra.toSMul
+No path between Commute and Algebra.toSMul.
+source: Rat.commSemiring
+destination: Commute.exp_right
+No path between Rat.commSemiring and Commute.exp_right.
+source: Rat.commSemiring
+destination: Eq.mpr
+Shortest path between  Rat.commSemiring  and  Eq.mpr : ['Rat.commSemiring', 'Rat.commRing', 'Rat.add_mul', 'Eq.mpr']
+source: Rat.commSemiring
+destination: Algebra.to_smulCommClass
+No path between Rat.commSemiring and Algebra.to_smulCommClass.
+source: Rat.commSemiring
+destination: instHSMul
+No path between Rat.commSemiring and instHSMul.
+source: Rat.commSemiring
+destination: IsScalarTower.right
+No path between Rat.commSemiring and IsScalarTower.right.
+source: Rat.commSemiring
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Rat.commSemiring and DivisionCommMonoid.toDivisionMonoid.
+source: Rat.commSemiring
+destination: Commute.pow_right
+No path between Rat.commSemiring and Commute.pow_right.
+source: Rat.commSemiring
+destination: DivInvOneMonoid.toInvOneClass
+No path between Rat.commSemiring and DivInvOneMonoid.toInvOneClass.
+source: Rat.commSemiring
+destination: Ring.toNonAssocRing
+No path between Rat.commSemiring and Ring.toNonAssocRing.
+source: Rat.commSemiring
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Rat.commSemiring and IsTopologicalRing.toIsTopologicalSemiring.
+source: Rat.commSemiring
+destination: Monoid.toMulOneClass
+No path between Rat.commSemiring and Monoid.toMulOneClass.
+source: Rat.commSemiring
+destination: NormedSpace.exp_eq_tsum
+No path between Rat.commSemiring and NormedSpace.exp_eq_tsum.
+source: Rat.commSemiring
+destination: NormedSpace.exp
+No path between Rat.commSemiring and NormedSpace.exp.
+source: Rat.commSemiring
+destination: Rat
+Shortest path between  Rat.commSemiring  and  Rat : ['Rat.commSemiring', 'Rat']
+source: Rat.commSemiring
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Rat.commSemiring and AddGroupWithOne.toAddMonoidWithOne.
+source: Rat.commSemiring
+destination: Algebra
+No path between Rat.commSemiring and Algebra.
+source: Rat.commSemiring
+destination: Classical.propDecidable
+No path between Rat.commSemiring and Classical.propDecidable.
+source: Rat.commSemiring
+destination: Commute
+No path between Rat.commSemiring and Commute.
+source: Rat.commSemiring
+destination: Rat.commSemiring
+Shortest path between  Rat.commSemiring  and  Rat.commSemiring : ['Rat.commSemiring']
+source: Rat.commSemiring
+destination: Algebra.toSMul
+No path between Rat.commSemiring and Algebra.toSMul.
+source: Algebra.toSMul
+destination: Commute.exp_right
+No path between Algebra.toSMul and Commute.exp_right.
+source: Algebra.toSMul
+destination: Eq.mpr
+No path between Algebra.toSMul and Eq.mpr.
+source: Algebra.toSMul
+destination: Algebra.to_smulCommClass
+No path between Algebra.toSMul and Algebra.to_smulCommClass.
+source: Algebra.toSMul
+destination: instHSMul
+Shortest path between  Algebra.toSMul  and  instHSMul : ['Algebra.toSMul', 'Algebra', 'Algebra.mk', 'instHSMul']
+source: Algebra.toSMul
+destination: IsScalarTower.right
+No path between Algebra.toSMul and IsScalarTower.right.
+source: Algebra.toSMul
+destination: DivisionCommMonoid.toDivisionMonoid
+No path between Algebra.toSMul and DivisionCommMonoid.toDivisionMonoid.
+source: Algebra.toSMul
+destination: Commute.pow_right
+No path between Algebra.toSMul and Commute.pow_right.
+source: Algebra.toSMul
+destination: DivInvOneMonoid.toInvOneClass
+No path between Algebra.toSMul and DivInvOneMonoid.toInvOneClass.
+source: Algebra.toSMul
+destination: Ring.toNonAssocRing
+No path between Algebra.toSMul and Ring.toNonAssocRing.
+source: Algebra.toSMul
+destination: IsTopologicalRing.toIsTopologicalSemiring
+No path between Algebra.toSMul and IsTopologicalRing.toIsTopologicalSemiring.
+source: Algebra.toSMul
+destination: Monoid.toMulOneClass
+No path between Algebra.toSMul and Monoid.toMulOneClass.
+source: Algebra.toSMul
+destination: NormedSpace.exp_eq_tsum
+No path between Algebra.toSMul and NormedSpace.exp_eq_tsum.
+source: Algebra.toSMul
+destination: NormedSpace.exp
+No path between Algebra.toSMul and NormedSpace.exp.
+source: Algebra.toSMul
+destination: Rat
+No path between Algebra.toSMul and Rat.
+source: Algebra.toSMul
+destination: AddGroupWithOne.toAddMonoidWithOne
+No path between Algebra.toSMul and AddGroupWithOne.toAddMonoidWithOne.
+source: Algebra.toSMul
+destination: Algebra
+Shortest path between  Algebra.toSMul  and  Algebra : ['Algebra.toSMul', 'Algebra']
+source: Algebra.toSMul
+destination: Classical.propDecidable
+No path between Algebra.toSMul and Classical.propDecidable.
+source: Algebra.toSMul
+destination: Commute
+No path between Algebra.toSMul and Commute.
+source: Algebra.toSMul
+destination: Rat.commSemiring
+No path between Algebra.toSMul and Rat.commSemiring.
+source: Algebra.toSMul
+destination: Algebra.toSMul
+Shortest path between  Algebra.toSMul  and  Algebra.toSMul : ['Algebra.toSMul']
+Link prediction - likelihood of an implication between 2 Mathlib vertices:
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- MeasureTheory.eLpNorm_indicator_sub_le_of_dist_bdd: 0.0003035464687038553
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- Polynomial.toContinuousMapAlgHom: 0.0001585467218579101
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- SimpleGraph.singletonFinsubgraph_le_adj_left: 0.0014607496328864628
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- StrictConcaveOn.comp: 0.00028217591522564756
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- exists_lt_ack_of_nat_primrec: 4.6867478112046736e-05
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- Submonoid.exists_mem_sup: 1.5740099477428697e-05
+Link prediction - Resource allocation index : idealFactorsEquivOfQuotEquiv -- Set.mem_image2: 6.253080342306468e-05

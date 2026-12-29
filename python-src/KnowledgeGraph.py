@@ -68,8 +68,16 @@ def analyze_MathLib_knowledge_graph():
 	print( "Top indegree theorems:", sorted( G.in_degree(), key=lambda x: x[1], reverse=True)[:20])
 	pr=nx.pagerank(G)
 	print("Page Rank of Mathlib - top centrality theorems:",sorted(pr.items(), key=lambda x: x[1], reverse=True)[:20])
-	#apsp=dict(nx.all_pairs_shortest_path(G))
-	#print("All pairs shortest paths :",apsp)
+	for source in list(G.nodes)[None:20:None]:
+		for destination in list(G.nodes)[None:20:None]:
+			try:
+				print("source:",source)
+				print("destination:",destination)
+				sp=nx.shortest_path(G,source,destination)
+				print("Shortest path between ",source," and ",destination,":",sp)
+			except Exception as ex:
+				print(ex)
+				continue
 	print("Link prediction - likelihood of an implication between 2 Mathlib vertices:")
 	link_prediction(G.to_undirected())
 
